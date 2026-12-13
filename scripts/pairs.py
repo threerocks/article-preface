@@ -91,10 +91,35 @@ def check(rows, pages=None, show=False):
     return versions
 
 
+def find_article(rows, query):
+    """按被引帖或文章反查，不能把引用者的帖子 ID 当作原帖。"""
+    match = re.fullmatch(
+        r"https://(?:(?:www|mobile)\.)?(?:x|twitter)\.com/"
+        r"(?:(?:\w+|i/web)/status|i/article)/(\d+)/?(?:[?#].*)?",
+        query.strip(), re.ASCII | re.IGNORECASE)
+    if match:
+        key = match[1]
+        article = "/i/article/" in query.lower().split("?", 1)[0].split("#", 1)[0]
+    elif re.fullmatch(r"[0-9]+", query.strip()):
+        key, article = query.strip(), None
+    else:
+        raise ValueError("请提供 X 原帖链接、文章链接或数字 ID")
+    hits = [r for r in rows if (article is not False and r[3] == key)
+            or (article is not True and r[2].rsplit("/", 1)[1] == key)]
+    if not hits:
+        print("本地样本未收录这篇的引用。不能据此断言未转发，请查原帖的引用和转发列表。")
+        return
+    print(f"本地命中 {len(hits)} 条。请核对在线原帖、版本及附件。")
+    for ref, quote, source, aid, role, body, _ in sorted(hits):
+        print(ref, "自引" if role == "self" else "他引", quote, source, aid, body[:12])
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--show", action="store_true", help="列出同文编号及文字重复组")
-    parser.add_argument("--stage", type=Path, help="已筛选的公开引用帖 JSON 目录，逐帖一文件")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--show", action="store_true", help="列出同文编号及文字重复组")
+    mode.add_argument("--find", metavar="URL_OR_ID", help="按原帖链接、Article 链接或数字 ID 查本地样本")
+    mode.add_argument("--stage", type=Path, help="已筛选的公开引用帖 JSON 目录，逐帖一文件")
     parser.add_argument("--prefix", help="新增来源大写编号前缀")
     parser.add_argument("--start", type=int, default=1, help="增量批次起始编号")
     opts = parser.parse_args()
@@ -104,6 +129,11 @@ def main():
         for line in p.read_text(encoding="utf-8").splitlines():
             for ref in re.findall(r"\[([A-Z]+[0-9]{3,})\]\(https://x\.com/", line):
                 pages[ref].append(line)
+    if opts.find is not None:
+        with redirect_stdout(sys.stderr):
+            versions = check(old, pages)
+        find_article(old, opts.find)
+        return 2 if versions else 0
     if opts.stage:
         if not opts.prefix or opts.start < 1 or not opts.stage.is_dir():
             parser.error("--stage 需给出目录、大写 --prefix 和正整数 --start")
