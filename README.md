@@ -1,8 +1,8 @@
 # 推荐序言 Skill
 
-读完长文，挑出一个读者现在用得上的细节，写一条可以直接转发的中文荐语。支持 X Article、译文首发、配图重推和本地 Markdown。
+读完长文，替读者挑一个值得点开的理由，写一条可以直接转发的中文荐语。支持 X Article、译文首发、配图重推和本地 Markdown。
 
-[下载 v2.0.0](https://github.com/threerocks/article-preface/releases/download/v2.0.0/article-preface.zip) · [使用规则](SKILL.md) · [同一篇文章，两个人怎么选](references/matched.md) · [数据说明](references/method.md)
+[下载最新安装包](https://github.com/threerocks/article-preface/releases/latest/download/article-preface.zip) · [使用规则](SKILL.md) · [同一篇文章，两个人怎么选](references/matched.md) · [数据说明](references/method.md)
 
 ## 先看一条成品
 
@@ -28,7 +28,7 @@ git clone https://github.com/threerocks/article-preface.git "$HOME/.codex/skills
 
 ## 怎么用
 
-给出原文链接、本地文件或全文，最好再加一个读者当下的处境。默认只输出一条，不代发。
+给出原文链接、本地文件或全文。只说“推荐一下”，会优先判断刷到文章的人为什么值得点开，一句话够用就收。希望读者能照着做，可以说明他手上有什么、正卡在哪儿。默认只输出一条，不代发。
 
 ```text
 用 $article-preface 推荐这篇文章，发给看得懂英文却说不出口的人。
@@ -36,7 +36,7 @@ git clone https://github.com/threerocks/article-preface.git "$HOME/.codex/skills
 https://x.com/Re7_AI/status/2129102757449879856
 ```
 
-- 想沿用 Yooee 的思路，可以说“写给正打算花钱解决这件事的人，看看文章里哪一步能先试”。
+- 想沿用 Yooee 的思路，可以说“我想转给做企业服务的朋友，这篇里哪件事值得他们留意？”
 - 想沿用 Chris 的思路，可以说“写给试过几次还卡住的人，帮他看清上回可能错在哪儿”。
 - 同文再推时，把旧配文、这次的图和文章一起给出。写译文首发时，说明原作者和译者。需要看依据时补一句“附原文位置和你新增的判断”。
 
@@ -52,7 +52,7 @@ https://x.com/Re7_AI/status/2129102757449879856
 
 | 想看什么 | 从哪里读起 |
 | --- | --- |
-| Yooee 如何换受众、挑出用途、在最后一句改变判断 | [五次推荐同一篇变现指南](references/yooee.md) · [113 条逐帖对照](references/yooee-pairs.md) |
+| Yooee 如何换受众、挑出用途、在最后一句改变判断 | [从纳德拉的长文到一句商机判断](references/yooee.md) · [113 条逐帖对照](references/yooee-pairs.md) |
 | Chris 怎么把一个抱怨转成判断条件，什么时候该写提问 | [同文重推与配图分工](references/chris.md) · [174 条逐帖对照](references/chris-pairs.md) |
 | 同样的原文，哪些区别可以解释，哪些只是猜测 | [17 篇共同原文与 61 条引用](references/matched.md) |
 | 从初稿改到成品，怎样判断有没有越过事实 | [删改示例与新题测试](references/editing.md) |

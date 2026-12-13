@@ -1,4 +1,4 @@
 interface:
   display_name: "推荐序言 Skill"
-  short_description: "从长文里找出读者眼下能用的一处判断，写一条能直接转发的中文推荐序"
+  short_description: "读完长文，说清这篇为什么值得点开，写一条能直接转发的中文推荐序"
   default_prompt: "用 $article-preface 读完这篇文章，给我写一条适合在 X 引用转发的中文推荐序。只给成品。"
