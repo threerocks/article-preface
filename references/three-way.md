@@ -1,0 +1,46 @@
+# 同样 14 篇文章，三个人分别带走了什么
+
+[如何自动选择](selection.md) · [Miles](miles.md) · [Yooee](yooee.md) · [Chris](chris.md) · [样本口径](sources.md)
+
+下表 14 篇、62 条引用。M 有 18 条，Y 有 14 条，C 有 30 条。每行都核对过被引帖 ID、Article ID、正文块序列和随块返回的 Markdown 内容。创业传记一行含 Chris 自引，其他 13 行均为三人引用第三方。§ 是原文对照位置，编号链接到每条配文。这里固定了文章，发布时间、关系、读者和附件并未完全固定。
+
+**先遮住三列人名。** 读第一列，想想你要转给谁。再看最后一列的取舍。若选错，回到原文检验究竟漏掉了读者处境，还是听信了标题。别用三人票数决定怎么写。
+
+| 原文与位置 | Miles | Yooee | Chris | 写新稿时怎样裁决 |
+| --- | --- | --- | --- | --- |
+| [视频制作 §117、133](https://x.com/EianLu/status/2118317430665613741) | [M135](https://x.com/miles_mazy/status/2118321297490895148) [M145](https://x.com/miles_mazy/status/2118862747551027672)<br>拿估价和转卖页做两次背书 | [Y052](https://x.com/Yooeec3/status/2118324104260661315)<br>把成本落在创作者的会员上 | [C030](https://x.com/ChrisHKAI/status/2127919424179147122) [C038](https://x.com/ChrisHKAI/status/2128074196185985321)<br>也拿挂售说稀缺和热度 | 给制片人时点出提交前能查哪一步。教程卖多少钱和做一条片花多少钱是两笔账。 |
+| [职业选择 §56–61、72、163–166](https://x.com/HussainIbarra/status/2127428280307646572) | [M332](https://x.com/miles_mazy/status/2129590435446161684)<br>反问平台依赖、收入和购买力 | [Y083](https://x.com/Yooeec3/status/2127658232638480692)<br>两幅图承接普通人的出路 | [C155](https://x.com/ChrisHKAI/status/2131328153926942874)<br>拿自己的经历做定位练习 | 想反驳先查作者也承认的弱点。他允许雇员主动创造工作。只争一个仍有分歧的前提。 |
+| [管理 Agent §5–7、37、136、218](https://x.com/Khazix0918/status/2127977232861974939) | [M306](https://x.com/miles_mazy/status/2127996187945181199)<br>把信息量与阅读时间相提并论 | [Y086](https://x.com/Yooeec3/status/2128037890328527209)<br>让人想象同时调度大量助手 | [C035](https://x.com/ChrisHKAI/status/2128002621491630520)<br>把上限移回人的管理能力 | 规模在标题里已有就问同一个错误会被放大多少次。没有阅读计时就别报分钟。 |
+| [目标的大小 §16、25、31、106](https://x.com/addyosmani/status/2128026328871952420) | [M309](https://x.com/miles_mazy/status/2128105651578495316) [M314](https://x.com/miles_mazy/status/2128437337189425492)<br>先与专家比，再缩到职业必读 | [Y088](https://x.com/Yooeec3/status/2128336451733750271)<br>比较两种水平的助手 | [C037](https://x.com/ChrisHKAI/status/2128074194856599972) [C042](https://x.com/ChrisHKAI/status/2128133333855178963) [C124](https://x.com/ChrisHKAI/status/2130576935474368837)<br>换过三次比较对象，末条与 M309 同措辞 | 想把目标放大多少与实际效率提高多少是两回事。挑原文怎么重找限制。 |
+| [编剧 §27、50、130、138、143、154、162](https://x.com/EianLu/status/2128447410905178221) | [M317](https://x.com/miles_mazy/status/2128485074685325746)<br>说自己为何留在这个平台 | [Y090](https://x.com/Yooeec3/status/2128457315388883309)<br>从技术普及说到最后的四套指令 | [C053](https://x.com/ChrisHKAI/status/2128476833285062842)<br>拿影片和点子如何落地招呼读者 | 已经有大纲，定位到诊断。只有灵感，先挑设定为什么还算不上故事。 |
+| [招聘 §1、6、20、27](https://x.com/eriktorenberg/status/2128157456505413692) | [M324](https://x.com/miles_mazy/status/2129066474266313071)<br>叫住还在卷学历工时的人 | [Y092](https://x.com/Yooeec3/status/2128699550584197627)<br>叫住仍沿用旧方式的人 | [C063](https://x.com/ChrisHKAI/status/2128795194917109915)<br>进一步点名毕业生 | 原作者给招聘方提议。转给候选人时只谈能展示的价值，不能宣布所有公司都改变了招聘。 |
+| [搭建助手 §15、30、51、65、142–145](https://x.com/gregisenberg/status/2128546860163879229) | [M319](https://x.com/miles_mazy/status/2128727247754612969) [M323](https://x.com/miles_mazy/status/2128848767159882137)<br>先建议腾周末，又把长指令拿出来 | [Y094](https://x.com/Yooeec3/status/2129041233855037895)<br>直达末尾的启动材料 | [C060](https://x.com/ChrisHKAI/status/2128749896794615852) [C077](https://x.com/ChrisHKAI/status/2129172682394509518) [C111](https://x.com/ChrisHKAI/status/2130176798856229151) [C163](https://x.com/ChrisHKAI/status/2131577278442147968)<br>先讲差距和时间，再请人列出三件重复工作 | 不知道交什么给它，先挑任务。已经有任务，直接给入口。一次只帮读者迈过其中一步。 |
+| [一天重启 §136、147、165、187](https://x.com/thedankoe/status/2010751592346030461) | [M272](https://x.com/miles_mazy/status/2126112769699168652) [M357](https://x.com/miles_mazy/status/2130680619415843219)<br>一次重读背书，一次洗澡睡觉的玩笑 | [Y095](https://x.com/Yooeec3/status/2129135418583196147)<br>把练习迁到英语 | [C001](https://x.com/ChrisHKAI/status/2126837545317150819) [C082](https://x.com/ChrisHKAI/status/2129402952829870450) [C106](https://x.com/ChrisHKAI/status/2129931432621375538) [C109](https://x.com/ChrisHKAI/status/2130097554394435629) [C122](https://x.com/ChrisHKAI/status/2130541887971086808) [C145](https://x.com/ChrisHKAI/status/2131214892040327467)<br>多次改用工作习惯、选题和身份 | 先辨认题目双关与正文方法。原文要求本人独处作答，别让模型代答。 |
+| [口语训练 §14–16、23–25、35、62](https://x.com/Re7_AI/status/2129102757449879856) | [M328](https://x.com/miles_mazy/status/2129447492999684382)<br>从付费课换到培训机构的饭碗 | [Y097](https://x.com/Yooeec3/status/2129566527699788072)<br>从省课费换到教别人 | [C083](https://x.com/ChrisHKAI/status/2129429533065728379) [C089](https://x.com/ChrisHKAI/status/2129519768780857812) [C097](https://x.com/ChrisHKAI/status/2129606803251937359) [C101](https://x.com/ChrisHKAI/status/2129754013276979369)<br>一会儿估价，一会儿说读得懂却开不了口 | 给学习者先说纠错时机。若受众是老师，才讨论怎样检验能否换个场景自己说。 |
+| [广告制作 §41、57、90、129、133](https://x.com/369Serena/status/2129845197198827522) | [M337](https://x.com/miles_mazy/status/2129878835697266984)<br>把审美判断接到广告客户 | [Y099](https://x.com/Yooeec3/status/2129872367111262685)<br>配合挂售图谈接单 | [C103](https://x.com/ChrisHKAI/status/2129855048901603495)<br>把商标变形和汉字乱码挑出来 | 有样片的推用途，交不了片的抓验收。两人想到接单仍只算一种用途假设。 |
+| [创业传记 §4、10、63、93、107](https://x.com/ChrisHKAI/status/2130136355409944936) | [M348](https://x.com/miles_mazy/status/2130184096810934274)<br>转向跟作者开玩笑 | [Y100](https://x.com/Yooeec3/status/2130142885538300377)<br>用收入吃惊引向人物经历 | [C116](https://x.com/ChrisHKAI/status/2130288773158273533) [C117](https://x.com/ChrisHKAI/status/2130320687432909266)<br>自引，先配视频，再抛团队支出 | 不能把熟人玩笑教给陌生人。月收入、年度营收与项目损失分开核对。 |
+| [写作 §1、11、20、27、39、54](https://x.com/addyosmani/status/2130198795678015606) | [M351](https://x.com/miles_mazy/status/2130304641292468466)<br>惊讶工程师也研究写作，谈减法 | [Y101](https://x.com/Yooeec3/status/2130218199023079587)<br>带自己的草稿来改 | [C113](https://x.com/ChrisHKAI/status/2130199661000659097)<br>指出每天写仍有机器味 | 新手可看工程师如何谈写作。有稿在手就找一句缺证据的话，少给通用润色口令。 |
+| [财务手册 §11、20、25、27、222](https://x.com/antibearthesis/status/2130369758831034744) | [M355](https://x.com/miles_mazy/status/2130622733776273524)<br>把十年后生活交给模型推想 | [Y102](https://x.com/Yooeec3/status/2130558065540018464)<br>也从长期愿望写提问 | [C126](https://x.com/ChrisHKAI/status/2130633563670290828) [C128](https://x.com/ChrisHKAI/status/2130806699212579159)<br>先写相同方向的问题，后改成能拒绝一份活多久 | 三人都用过长期提问，仍不宜要求模型预言。文章给了实际可取用的钱和月支出两个输入。 |
+| [工程岗位 §1、8、10、13、16–18](https://x.com/katelyn_lesse/status/2114542280535318557) | [M362](https://x.com/miles_mazy/status/2131012807475048526)<br>用同行推荐再强调人的位置 | [Y109](https://x.com/Yooeec3/status/2131302972756009335)<br>只留职业与长期影响 | [C143](https://x.com/ChrisHKAI/status/2131192241175822362)<br>结合技术栈挑一个方向 | 若读者正在值班，优先挑权限、监控或停止中他管的一项。泛读不编职业危机。 |
+
+## 三种容易认错的相似
+
+**同一句出现两次。** 去掉末尾重复的被引链接和空白，保留标点、表情与大小写。以下七组在同篇正文下有相同的引用文字。按本批帖子时间，M 都在对应 C 之前。时间顺序不足以证明谁起草、是否转载或是否获得授权。研究写法时，一组留下一个文字证据，另记它又在什么时间和附件下出现。
+
+| 原文 | Miles | Chris |
+| --- | --- | --- |
+| [Critical thinking when…](https://x.com/addyosmani/status/2117512471930167377) | [M284](https://x.com/miles_mazy/status/2126612311381008610) | [C007](https://x.com/ChrisHKAI/status/2127190873486332028) |
+| [How Uber Evals 1 Milli…](https://x.com/UberEng/status/2125008806249930999) | [M289](https://x.com/miles_mazy/status/2127196661705552104) | [C057](https://x.com/ChrisHKAI/status/2128632372203487694) |
+| [How the Claude Code te…](https://x.com/addyosmani/status/2114604912520921136) | [M295](https://x.com/miles_mazy/status/2127364525301100624) | [C045](https://x.com/ChrisHKAI/status/2128285083542987051) |
+| [What if AGI is already…](https://x.com/IAmPascio/status/2098799094835675574) | [M304](https://x.com/miles_mazy/status/2127907596275204212) | [C055](https://x.com/ChrisHKAI/status/2128502997319921898) [C071](https://x.com/ChrisHKAI/status/2128994759741964313) |
+| [Your Ambition is your …](https://x.com/addyosmani/status/2128026328871952420) | [M309](https://x.com/miles_mazy/status/2128105651578495316) | [C124](https://x.com/ChrisHKAI/status/2130576935474368837) |
+| [Your Entire Life Chang…](https://x.com/devoncnp/status/2105345806870126935) | [M313](https://x.com/miles_mazy/status/2128422992673714680) | [C087](https://x.com/ChrisHKAI/status/2129497321914368257) |
+| [How to get dangerously…](https://x.com/gregisenberg/status/2128546860163879229) | [M319](https://x.com/miles_mazy/status/2128727247754612969) | [C111](https://x.com/ChrisHKAI/status/2130176798856229151) |
+
+**原文已经把话写好了。** [M323](https://x.com/miles_mazy/status/2128848767159882137) 与 [Y094](https://x.com/Yooeec3/status/2129041233855037895) 有许多相同的步骤，因为[原文](https://x.com/gregisenberg/status/2128546860163879229) §144 本来就有整段提问。能看出取舍的部分是两条各自加在前面的话。一个先赞赏写提问的手艺，一个明确说到哪里找、拿去做什么。将共有的译文扣掉再比较。
+
+**目的相同，付出不同。** [M355](https://x.com/miles_mazy/status/2130622733776273524)、[Y102](https://x.com/Yooeec3/status/2130558065540018464)、[C126](https://x.com/ChrisHKAI/status/2130633563670290828) 都想让读者想象十年后的生活，措辞有同有异。[C128](https://x.com/ChrisHKAI/status/2130806699212579159) 把一个宽泛愿望改成能拒绝工作多久，读者要提供实际月支出。前者容易立即理解，后者可核算。来稿若只想引起兴趣，也可以直接问“真想推掉下一个项目，手头的钱允许你挑多久？”无需顺手增加十年规划。这是独立试写。
+
+## 三人之外还有哪部分材料
+
+[M333](https://x.com/miles_mazy/status/2129730860152967497) 与 [Y098](https://x.com/Yooeec3/status/2129820346996109454) 同引[纳德拉的文章](https://x.com/satyanadella/status/2129601701812592963)，本批 Chris 没有配对记录，不补写第三人。另有 3 篇只有 Y 和 C 同引，见[两人对照](matched.md)。长文还是一句话、是否用提问、要不要放图，都先看对应的原文与读者需要。完整的重合关系可用[离线核对工具](../scripts/pairs.py)按编号列出。

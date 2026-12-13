@@ -1,6 +1,6 @@
 # 两个人读到同一篇之后
 
-[写作指令](../SKILL.md) · [Yooee](yooee.md) · [Chris](chris.md) · [样本口径](method.md)
+[三人同文](three-way.md) · [写作指令](../SKILL.md) · [Yooee](yooee.md) · [Chris](chris.md) · [样本口径](method.md)
 
 17 篇都核实了相同的被引帖、Article ID 和正文块序列。共 18 条 Y、43 条 C。其中 14 组的可比基础是两人都引第三方，另有 3 组是一人自引一人他引。表按 Y 首次出现顺序排列，想排除自引角色，只看下表除创业传记、清晰表达、怎样引用文章外的 14 组。
 

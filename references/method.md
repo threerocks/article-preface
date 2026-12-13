@@ -1,6 +1,6 @@
-# 样本范围与复核办法
+# Yooee 和 Chris 的样本范围与复核办法
 
-[逐条查 Yooee](yooee-pairs.md) · [按原文查 Chris](chris-pairs.md) · [查共同原文](matched.md) · [写作指令](../SKILL.md)
+[三人合并口径与新增素材](sources.md) · [逐条查 Yooee](yooee-pairs.md) · [按原文查 Chris](chris-pairs.md) · [查共同原文](matched.md) · [写作指令](../SKILL.md)
 
 ## 先看分母
 
